@@ -7,4 +7,5 @@ A Tableau Data Extract file is a compressed file specially optimized for Tableau
 ## Guide
 * [Installation](https://github.com/cdeptula/tdeoutputplugin/wiki/Installation)
 * [User Guide](https://github.com/cdeptula/tdeoutputplugin/wiki/User-Guide)
+* [Common Errors](https://github.com/cdeptula/tdeoutputplugin/wiki/Common-Errors)
 
