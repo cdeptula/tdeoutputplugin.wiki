@@ -4,3 +4,6 @@ The Tableau Data Extract plugin for Pentaho Data Integration allows you to use P
 
 A Tableau Data Extract file is a compressed file specially optimized for Tableau performance. If you are familiar with Tableau, a TDE is what Tableau creates when you tell Tableau to perform extracts from a data source instead of connecting live. This plugin skips that step and goes directly to the TDE file format.
 
+## Guide
+* [Installation](https://github.com/cdeptula/tdeoutputplugin/wiki/Installation)
+
