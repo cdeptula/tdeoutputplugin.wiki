@@ -1,4 +1,6 @@
 # General Description
+**Reminder: The Tableau Data Extract plugin will only run in a Windows environment at this time.**
+
 The Tableau Data Extract plugin allows Pentaho to write directly to a Tableau Data Extract (.tde) file.  
 
 To use a TDE file in Tableau Desktop follow the instructions at http://onlinehelp.tableausoftware.com/v8.0/pro/online/en-us/examples_extract.html.  
