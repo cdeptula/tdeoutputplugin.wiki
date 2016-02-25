@@ -1,9 +1,12 @@
 # System Requirements
 
-* Windows
+# Version 2.x+
+* Pentaho Data Integration 6.0 and above
+* Tableau 9.1 and above
+
+# Version 1.x
 * Pentaho Data Integration 4.3 and above
-* Tableau 8.0, 8.1
-* The plugin only runs in Windows environments due to Tableau API limitations.
+* Tableau 8.0 to 9.0
 
 # Installation
 
@@ -11,18 +14,9 @@
 
 Due to licensing the Tableau Data Extract API is not distributed through the Pentaho Marketplace and must be separately downloaded and installed.
 
-1. Install the Tableau Data Exract Output plugin from the Pentaho marketplace.
-1. Download the "C/C++/Java" data extract API from Tableau. Choose the 32 bit or 64 bit version based on your Java JDK. - http://www.tableausoftware.com/data-extract-api
-1. Unzip the downloaded zip.
-1. For PDI 5.0 and above - Copy the contents of the Java directory to ${PDI_HOME}/plugins/steps/TDEOutputPlugin directory.
-1. For PDI 4.8 and below - Copy the contents of the Java6 directory to ${PDI_HOME}/plugins/steps/TDEOutputPlugin directory.
-1. Add the bin folder to your system path.
-1. Right click on "My Computer" and go to "Properties"
-1. Select "Advanced system settings"
-1. Click the "Environment Variables" button.
-1. Under "System variables" select the "Path" variable and click "Edit"
-1. At the end of the "Variable value" add a ; and the path to the bin directory of the downloaded zip.
-1. Click OK
+1. Download the Tableau SDK for Java from http://onlinehelp.tableau.com/current/api/sdk/en-us/SDK/tableau_sdk_installing.htm#downloading
+1. Follow the instructions for your environment to install the Tableau SDK: http://onlinehelp.tableau.com/current/api/sdk/en-us/help.htm#SDK/tableau_sdk_using_java_eclipse.htm%3FTocPath%3D_____5
+1. Copy the jar files from sdk-install-dir/Java to ${PDI_HOME}/plugins/steps/TDEOutputPlugin/lib directory.
 1. Restart PDI
 
 ## Manual Install
