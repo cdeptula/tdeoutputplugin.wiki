@@ -1,4 +1,4 @@
-A big thanks to my employer OpenBI (http://www.openbi.com) for allowing me to open source and make this plugin available.
+A big thanks to my employer Inquidia Consulting (http://www.inquidia.com) for allowing me to open source and make this plugin available.
 
 The Tableau Data Extract plugin for Pentaho Data Integration allows you to use Pentaho's ETL capabilities blend data from multiple sources into a single Tableau Data Extract (tde) file. You can then publish the TDE file to a Tableau server or use the TDE in Tableau Desktop.
 
